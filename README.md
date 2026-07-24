@@ -1,3 +1,7 @@
+> El showcase en vivo de este gemelo esta en https://github.com/camelojd/portafolio-solarpunk
+> (React + Vite + Three.js, corriendo en https://portafolio-solarpunk.vercel.app).
+> Este repositorio es el andamiaje de la version de produccion (Python + Unity), en construccion.
+
 # CanalAlerta DT, Gemelo Digital de una Cuenca de Drenaje Urbano con Alerta Temprana
 
 ![Estado](https://img.shields.io/badge/estado-demo%20funcional-success)
